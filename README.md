@@ -19,12 +19,13 @@ This lab was built to demonstrate and refine hands-on skills in:
 
 <img width="2400" height="1520" alt="ad_lab_network_diagram" src="https://github.com/user-attachments/assets/5d73f5cb-55f3-42ab-83e9-28e0bf095fb1" />
 
+##
+
 ## Goals
  
 - Deploy a Windows Server 2025 domain controller with Active Directory Domain Services and DNS.
 - Design an Organizational Unit (OU) structure and create users and security groups.
 - Perform common help desk tasks: password resets and account unlocks.
-- Create shared folders, control access with security group permissions, and map them as network drives.
 - Join a Windows 11 client to the domain and sign in with domain accounts.
 ## Lab Environment
  
@@ -49,8 +50,6 @@ This lab was built to demonstrate and refine hands-on skills in:
 - Joining Windows clients to a domain
 - Virtualization with VirtualBox
 - Static IP addressing
-- File share permissions using security groups
-- Mapping network drives
 - Technical documentation
 ## Project Summary
  
@@ -59,26 +58,41 @@ This lab was built to demonstrate and refine hands-on skills in:
 - Installed Windows Server 2025 (Desktop Experience) on a new VM and set a static IP address.
 - Installed the Active Directory Domain Services role and promoted the server to a domain controller with a new forest, `homelab.local`.
 - DNS was installed as part of promotion, and the server was configured to use itself as its DNS server.
+
+<img width="1024" height="854" alt="image" src="https://github.com/user-attachments/assets/ccfdcec3-f421-41c7-a85b-d5149894033c" />
+
+##
+
 ### Configuring Active Directory
  
-- Created example branches (Branch 1 and Branch 2).
-- Created OUs within each branch: Computers, Users, and Groups.
+- Created an example office
+- Created OUs within Active Directory
 - Created six test user accounts across the OUs.
 - Created security groups: Finance, HR, and IT.
+
+<img width="1026" height="851" alt="image" src="https://github.com/user-attachments/assets/9559f200-2f9a-420e-a89c-494538c40c9c" />
+
+<img width="1026" height="851" alt="image" src="https://github.com/user-attachments/assets/77deff32-5a7b-4d8a-9922-2ef632950e4a" />
+
+
 ### Joining a Client to the Domain
  
 - Installed Windows 11 Pro on a new VM and set the DNS server to the domain controller's IP address (`192.168.56.10`).
 - Joined the machine to `homelab.local` and signed in with a domain account.
 - Confirmed the computer object appeared in Active Directory.
+
+<img width="1026" height="851" alt="image" src="https://github.com/user-attachments/assets/d11f9576-c2a6-41b8-8981-e78c9b1723f4" />
+
+
 ### Performing Help Desk Tasks
  
-- Set folder permissions for groups and added users to those groups.
+
 - Reset passwords.
 - Added and removed users from OUs and groups.
 - Locked and unlocked accounts.
 - Disabled and enabled accounts.
 - Searched for specific objects across the domain.
-- Created shared folders, granted access to authorized groups, and mapped them as network drives.
+
 ## Lessons Learned
  
 Throughout this project, I deepened my understanding of:
